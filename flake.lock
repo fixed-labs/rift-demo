@@ -21,16 +21,15 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1784772440,
-        "narHash": "sha256-KjSuLNHHzULL2KanpzeIV8Y2HzAtea91x/qebDddvUQ=",
+        "lastModified": 1784820934,
+        "narHash": "sha256-WDKsaFlbrDvpwPdbQGQ9sVd7LDzRghiz1hmTPhIq5A4=",
         "owner": "fixed-labs",
         "repo": "oss",
-        "rev": "c7cff97901fb7bac487efaf904b1380a362e9dfa",
+        "rev": "d7e46d91d77ca1a5debc6d0cecdd312a7b8a5eb4",
         "type": "github"
       },
       "original": {
         "owner": "fixed-labs",
-        "ref": "warm-suspend-thaw-test",
         "repo": "oss",
         "type": "github"
       }

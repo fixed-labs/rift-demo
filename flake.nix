@@ -10,7 +10,7 @@
 {
   description = "Rift demo project";
 
-  inputs.rift.url = "github:fixed-labs/oss/warm-suspend-thaw-test";
+  inputs.rift.url = "github:fixed-labs/oss";
 
   outputs =
     { self, rift, ... }:
