@@ -21,11 +21,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1785325860,
-        "narHash": "sha256-d1wwnAZJXIUgespHH4+9n6/3S0Kpb6J0IHm9NxLnrqY=",
+        "lastModified": 1785950393,
+        "narHash": "sha256-beK/uEm2ukNsoFubcdCxVx3pOrWVwEpU0i/6A+OO7PI=",
         "owner": "fixed-labs",
         "repo": "oss",
-        "rev": "5d01a80b2043f2585671573db81dc2feb73b7de6",
+        "rev": "3ae133ac3225718462a5161126cca8becda02537",
         "type": "github"
       },
       "original": {
